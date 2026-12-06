@@ -5,7 +5,25 @@
     "my-plugin": {
       "name": "My Plugin",
       "description": "One line on what the product does.",
-      "url": "https://example.com/my-plugin"
+      "url": "https://example.com/my-plugin",
+      "icon": "icon.png",
+      "images": [
+        {
+          "file": "images/main.png",
+          "alt": "Replace with a screenshot of your product and say what it shows.",
+          "caption": "Placeholder: replace or remove"
+        }
+      ]
+    }
+  },
+  "developer": {
+    "name": "Your team",
+    "about": "One or two lines on what you make.",
+    "url": "https://example.com",
+    "logo": "logo.png",
+    "accent": "#2563EB",
+    "links": {
+      "github": "https://github.com/your-name"
     }
   },
   "groups": {

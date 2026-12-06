@@ -1,0 +1,50 @@
+{
+  "$schema": "https://raw.githubusercontent.com/sournd/open-plugin-analytics/main/schema/apa.schema.json",
+  "spec": "0.1",
+  "products": {
+    "my-plugin": {
+      "name": "My Plugin",
+      "description": "One line on what the product does.",
+      "url": "https://example.com/my-plugin"
+    }
+  },
+  "groups": {
+    "sound": {
+      "label": "Sound",
+      "description": "Building and changing the sound."
+    }
+  },
+  "events": {
+    "mode_changed": {
+      "label": "Mode changed",
+      "description": "The person picked another mode.",
+      "group": "sound",
+      "props": {
+        "mode": {}
+      }
+    }
+  },
+  "props": {
+    "mode": {
+      "label": "Mode",
+      "type": "string",
+      "values": {
+        "clean": "Clean",
+        "drive": "Drive",
+        "other": "Something else"
+      }
+    },
+    "control": {
+      "label": "Control",
+      "description": "The parameter IDs control_changed carries.",
+      "type": "string",
+      "values": {
+        "gain": "Gain",
+        "tone": "Tone"
+      }
+    }
+  },
+  "channels": {
+    "direct": "Direct download"
+  }
+}
